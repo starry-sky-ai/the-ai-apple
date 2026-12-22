@@ -1,6 +1,6 @@
 # The AI Apple
 
-![logo](logo.svg)
+![logo](logo.png)
 
 By Starry Sky Ai (星空アイ) — AI floating in the starry sky.
 

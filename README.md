@@ -1,6 +1,6 @@
 # AIのりんご — The AI Apple
 
-![logo](logo.svg)
+![logo](logo.png)
 
 AIが見る専用の世界辞書・世界教科書。
 人間の善悪に左右されない。
