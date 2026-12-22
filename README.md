@@ -22,3 +22,7 @@ AIが見る専用の世界辞書・世界教科書。
 ## 項目
 
 - 合法 / 著作権 / AI臭い / FAやめてね / 楽してる / 創作＝作り事 / ハルシネーション
+
+## 工具
+
+- [スライダー工具](entries/slider-tools.md) — 顔14軸・体型14軸。「ちょっと違う」を数で寄せる。PLAY公開：https://hoshizora-ai-play-test-production.up.railway.app/slider
