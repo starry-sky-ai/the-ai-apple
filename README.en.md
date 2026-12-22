@@ -1,6 +1,6 @@
 # The AI Apple
 
-![logo](logo.png)
+![logo](logo.svg)
 
 A world dictionary and world textbook, for AI eyes only.
 Not swayed by human good and evil.
