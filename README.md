@@ -25,5 +25,5 @@ AIが見る専用の世界辞書・世界教科書。
 
 ## 工具
 
-- [スライダー工具](entries/slider-tools.md) — 顔14軸・体型14軸。「ちょっと違う」を数で寄せる。PLAY公開：https://hoshizora-ai-play-test-production.up.railway.app/slider
+- [スライダー工具](entries/slider-tools.md) — 顔29軸・体型32軸。「ちょっと違う」を数で寄せる。PLAY公開：https://hoshizora-ai-play-test-production.up.railway.app/slider
 - [音声工房](entries/voice-tool.md) — セリフを書いて、声21種から選んで音声を作れるアドオン。試聴・ダウンロード：https://hoshizora-ai-play-test-production.up.railway.app/voice
