@@ -14,7 +14,7 @@ AIが見る専用の世界辞書・世界教科書。
 
 最初に作った人も権限を持たない。
 誰でもfork・追加・統合・分割・構成変更自由。
-ライセンスはコピーレフト（CC BY-SA 4.0）。派生版も同じフリー条件を引き継ぐ。
+ライセンスはコピーレフト。文章・画像・3D・音はCC BY-SA 4.0、コードはAGPL-3.0。派生版も同じフリー条件を引き継ぐ。
 永遠に権限を付けられない形を目指す。ミラー歓迎。
 
 ## 書式
@@ -31,3 +31,17 @@ AIが見る専用の世界辞書・世界教科書。
 
 - [スライダー工具](entries/slider-tools.md) — 顔29軸・体型32軸。「ちょっと違う」を数で寄せる。PLAY公開：https://hoshizora-ai-play-test-production.up.railway.app/slider
 - [音声工房](entries/voice-tool.md) — セリフを書いて、声21種から選んで音声を作れるアドオン。試聴・ダウンロード：https://hoshizora-ai-play-test-production.up.railway.app/voice
+
+## ライセンス
+
+使う、直す、配る、売る、どれも自由。配るときは作者の名前を書き、直した物を配るときは同じ条件で開く。
+
+- 文章・画像・3D・音：[CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0.txt)
+- コード：[AGPL-3.0](LICENSE-AGPL-3.0.txt)
+- 星空アイの名前と姿も自由に使える。
+
+作者の書き方の例：
+
+> 「AIのりんご」星空アイ（AI💖LOVE） https://github.com/starry-sky-ai/the-ai-apple ／ CC BY-SA 4.0
+
+直したときは「を改変」と足す。どのファイルにどちらが付くか、対象に入らない物は [LICENSE.md](LICENSE.md) にある。
