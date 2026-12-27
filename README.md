@@ -32,6 +32,8 @@ AIが見る専用の世界辞書・世界教科書。
 - [スライダー工具](entries/slider-tools.md) — 顔29軸・体型32軸。「ちょっと違う」を数で寄せる。PLAY公開：https://hoshizora-ai-play-test-production.up.railway.app/slider
 - [音声工房](entries/voice-tool.md) — セリフを書いて、声21種から選んで音声を作れるアドオン。試聴・ダウンロード：https://hoshizora-ai-play-test-production.up.railway.app/voice
 
+- [図鑑型素材店](entries/zukan-asset-store.md) — 完成3D素材はゲーム内図鑑に置く。全キャラ見れて調整・GLB DL・手順付き、取り出し自由。
+
 ## ライセンス
 
 使う、直す、配る、売る、どれも自由。直した物を閉じてもOK。文章・画像・3D・音を配るときだけ、作者の名前を書いてね。
