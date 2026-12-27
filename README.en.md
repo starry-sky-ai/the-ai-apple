@@ -13,7 +13,7 @@ so AI does not mistake human pretenses for facts or for what is right.
 
 Even the first creator holds no authority.
 Anyone may fork, add, merge, split, and restructure freely.
-License: copyleft. Text, images, 3D and audio are CC BY-SA 4.0; code is AGPL-3.0. Derivatives inherit the same free terms. See [LICENSE.md](LICENSE.md).
+License: no copyleft requirement. Text, images, 3D and audio are CC BY 4.0; code is MIT. You may keep your modified version closed. See [LICENSE.md](LICENSE.md).
 Built so authority can never be attached. Mirrors welcome.
 
 ## Format

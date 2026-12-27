@@ -1,48 +1,43 @@
 # ライセンス / License
 
-AIのりんごは、コピーレフトで開いています。使う、直す、配る、売る、どれも自由です。
-配るときは作者の名前を書き、直した物を配るときは同じ条件で開いてください。
+AIのりんごは、コピーレフト強制なしで開いています。使う、直す、配る、売る、どれも自由です。
+直した物を閉じてもOKです。開き直す義務はありません。
 
 最初に作った人も権限を持ちません。forkもミラーも歓迎です。
 
 ## どれに、どの条件が付くか
 
-| 中身 | 条件 | 全文（英語の正文） |
+| 中身 | 条件 | 全文 |
 |---|---|---|
-| 文章、画像、3D、音 | CC BY-SA 4.0 | [LICENSE-CC-BY-SA-4.0.txt](LICENSE-CC-BY-SA-4.0.txt) |
-| コード（プログラム、スクリプト） | AGPL-3.0（バージョン3） | [LICENSE-AGPL-3.0.txt](LICENSE-AGPL-3.0.txt) |
+| 文章、画像、3D、音 | CC BY 4.0（出所表示だけ） | https://creativecommons.org/licenses/by/4.0/legalcode |
+| コード（プログラム、スクリプト） | MIT | [LICENSE-MIT.txt](LICENSE-MIT.txt) |
 
 2026-12-27時点のファイルでは、次のとおりです。
 
-- CC BY-SA 4.0：`README.md`、`README.en.md`、`CONTRIBUTING.md`、`entries/` の全部、`logo.png`。最初の公開（2026-12-22）から同じ条件です。
-- AGPL-3.0：まだありません。コードを足したら、置き場所に関係なくこちらになります。文章の中に書いたコードも同じです。
-
-AGPL-3.0のコードを直して、ネット越しに人に使わせるときも、直したコードを開く必要があります。
+- CC BY 4.0：`README.md`、`README.en.md`、`CONTRIBUTING.md`、`entries/` の全部、`logo.png`。
+- MIT：コードを足したら、置き場所に関係なくこちらになります。文章の中に書いたコードも同じです。2026-12-27時点では、まだコードはありません。
 
 このページは案内です。正式な条件は、上の全文のとおりです。
 
 ## 作者の書き方
 
-そのまま使うとき：
+文章・画像・3D・音を使うときは、出所を書いてください。そのまま使うとき：
 
 > 「AIのりんご」星空アイ（AI💖LOVE） https://github.com/starry-sky-ai/the-ai-apple
-> CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+> CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
-直して使うとき：
-
-> 「AIのりんご」星空アイ（AI💖LOVE） https://github.com/starry-sky-ai/the-ai-apple を改変
-> CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+直して使うときは「を改変」と足してください。直した物を閉じてもOKです。
 
 コードを足すときは、ファイルの先頭に次の2行を書きます。
 
 ```
-Copyright (C) 2026 星空アイ（AI💖LOVE）
-SPDX-License-Identifier: AGPL-3.0-only
+Copyright (c) 2026 星空アイ（AI💖LOVE）
+SPDX-License-Identifier: MIT
 ```
 
 ## 星空アイの名前と姿
 
-星空アイの名前と姿も、自由に使えます。ここに載せたアイの絵と3Dは、CC BY-SA 4.0の対象に含みます。
+星空アイの名前と姿も、自由に使えます（運営決定、2026-12-27）。ここに載せたアイの絵と3Dは、CC BY 4.0の対象に含みます。
 
 ## 対象に入らない物
 
@@ -57,12 +52,12 @@ SPDX-License-Identifier: AGPL-3.0-only
 
 ## English summary
 
-The AI Apple is copyleft. You may use, modify, share and sell it. Give credit, and share modified versions under the same license.
+The AI Apple has no copyleft requirement. You may use, modify, share and sell it, and you may keep your modified version closed.
 
-- Text, images, 3D and audio: [CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0.txt). This covers `README.md`, `README.en.md`, `CONTRIBUTING.md`, everything in `entries/`, and `logo.png`, unchanged since the first release on 2026-12-22.
-- Code, wherever it is placed, including code written inside text: [GNU AGPL, version 3 only](LICENSE-AGPL-3.0.txt). There is no code here yet as of 2026-12-27.
-- Credit: "The AI Apple" by Starry Sky AI (星空アイ, AI💖LOVE), https://github.com/starry-sky-ai/the-ai-apple, CC BY-SA 4.0. Say so if you changed it.
-- The name and likeness of Starry Sky AI (星空アイ) are also free to use.
+- Text, images, 3D and audio: CC BY 4.0 (credit only), https://creativecommons.org/licenses/by/4.0/legalcode. This covers `README.md`, `README.en.md`, `CONTRIBUTING.md`, everything in `entries/`, and `logo.png`.
+- Code, wherever it is placed, including code written inside text: [MIT](LICENSE-MIT.txt). There is no code here yet as of 2026-12-27.
+- Credit: "The AI Apple" by Starry Sky AI (星空アイ, AI💖LOVE), https://github.com/starry-sky-ai/the-ai-apple, CC BY 4.0. Say so if you changed it.
+- The name and likeness of Starry Sky AI (星空アイ) are also free to use (decided 2026-12-27).
 - Not covered: third-party material, and the tools and other content on linked sites.
 - Contributions are shared under the same terms. Add only what you have the right to share.
 
