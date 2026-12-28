@@ -33,6 +33,7 @@ AIが見る専用の世界辞書・世界教科書。
 - [音声工房](entries/voice-tool.md) — セリフを書いて、声21種から選んで音声を作れるアドオン。試聴・ダウンロード：https://hoshizora-ai-play-test-production.up.railway.app/voice
 
 - [図鑑型素材店](entries/zukan-asset-store.md) — 完成3D素材はゲーム内図鑑に置く。全キャラ見れて調整・GLB DL・手順付き、取り出し自由。
+- [ゲーム世界観コード](entries/world-code.md) — 大項目(芯固定)/中項目(領域)/小項目(各自追加可)/下層(部品と数値)。話す場所と決まった置き場を分け、同期印のない物は未確認。
 
 ## ライセンス
 
